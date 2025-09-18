@@ -1,0 +1,144 @@
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"currentTime":"2025-09-18T21:39:29.817Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"level":"info","message":"Running demo database operations...","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"createdAt":"2025-09-18T21:39:29.869Z","email":"john.doe@example.com","id":1,"isActive":true,"level":"info","message":"Created user:","name":"John Doe","password":"hashed_password_here","service":"warp-app","timestamp":"2025-09-18 17:39:29","updatedAt":"2025-09-18T21:39:29.869Z"}
+{"authorId":1,"content":"This is the content of my first post!","createdAt":"2025-09-18T21:39:29.913Z","id":1,"isPublished":true,"level":"info","message":"Created post:","service":"warp-app","timestamp":"2025-09-18 17:39:29","title":"My First Post","updatedAt":"2025-09-18T21:39:29.913Z"}
+{"0":{"createdAt":"2025-09-18T21:39:29.869Z","email":"john.doe@example.com","id":1,"isActive":true,"name":"John Doe","password":"hashed_password_here","updatedAt":"2025-09-18T21:39:29.869Z"},"level":"info","message":"All users:","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"0":{"author":{"email":"john.doe@example.com","id":1,"name":"John Doe"},"content":"This is the content of my first post!","createdAt":"2025-09-18T21:39:29.913Z","id":1,"isPublished":true,"title":"My First Post"},"level":"info","message":"Posts with authors:","service":"warp-app","timestamp":"2025-09-18 17:39:29"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 17:47:29"}
+{"currentTime":"2025-09-18T21:47:29.944Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:47:29"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"currentTime":"2025-09-18T21:48:58.678Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 17:48:58"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 17:50:25","userAgent":"HTTPie"}
+{"currentTime":"2025-09-18T21:50:25.614Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:50:25"}
+{"level":"info","message":"Received SIGINT, closing database connection...","service":"warp-app","timestamp":"2025-09-18 17:50:44"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 17:55:43"}
+{"currentTime":"2025-09-18T21:55:44.549Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 17:55:44"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 17:56:00","userAgent":"HTTPie/3.2.4"}
+{"currentTime":"2025-09-18T21:56:00.455Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 17:56:00"}
+{"level":"info","message":"Received SIGTERM, closing database connection...","service":"warp-app","timestamp":"2025-09-18 18:02:06"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 18:34:28"}
+{"currentTime":"2025-09-18T22:34:29.941Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 18:34:29"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:02","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:02"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:02","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:02"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:14","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:14"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:14","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:15"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:27","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:27"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:27","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:27"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:31","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:31"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:31","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:31"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:37","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:37"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:37","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:37"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:37","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:37"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:38","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:38"}
+{"ip":"::1","level":"info","message":"GET /api/users/stats","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /api/posts/stats","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"active":1,"inactive":0,"level":"info","message":"User statistics retrieved","recentlyCreated":{"lastMonth":1,"lastWeek":1},"service":"warp-app","timestamp":"2025-09-18 18:36:54","total":1}
+{"ip":"::1","level":"info","message":"GET /api/users/stats","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"active":1,"inactive":0,"level":"info","message":"User statistics retrieved","recentlyCreated":{"lastMonth":1,"lastWeek":1},"service":"warp-app","timestamp":"2025-09-18 18:36:54","total":1}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:54"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"draft":0,"level":"info","message":"Post statistics retrieved","published":1,"service":"warp-app","timestamp":"2025-09-18 18:36:54","total":1}
+{"ip":"::1","level":"info","message":"GET /api/posts/stats","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:36:54"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:54"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:36:54","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"draft":0,"level":"info","message":"Post statistics retrieved","published":1,"service":"warp-app","timestamp":"2025-09-18 18:36:54","total":1}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:36:55"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:37:07","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:37:07"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:37:07","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:37:07"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:37:44","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:37:44"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:37:44","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:37:44"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:37:55","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:37:55"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:37:55","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:37:55"}
+{"level":"info","message":"Received SIGINT, closing database connection...","service":"warp-app","timestamp":"2025-09-18 18:38:19"}
+{"currentTime":"2025-09-18T22:44:45.260Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 18:44:44"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 18:44:44"}
+{"level":"info","message":"Database connection closed","service":"warp-app","timestamp":"2025-09-18 18:44:45"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 18:46:07"}
+{"currentTime":"2025-09-18T22:46:08.703Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 18:46:08"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:46:30","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:46:30"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:46:30","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 posts","service":"warp-app","timestamp":"2025-09-18 18:46:30"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:46:31","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:46:31"}
+{"ip":"::1","level":"info","message":"GET /api/users","service":"warp-app","timestamp":"2025-09-18 18:46:31","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 1 users","service":"warp-app","timestamp":"2025-09-18 18:46:31"}
+{"ip":"::1","level":"info","message":"POST /api/posts","service":"warp-app","timestamp":"2025-09-18 18:46:47","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"authorId":1,"level":"info","message":"Post created with ID 2","postId":2,"service":"warp-app","timestamp":"2025-09-18 18:46:47"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:46:49","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 2 posts","service":"warp-app","timestamp":"2025-09-18 18:46:49"}
+{"ip":"::1","level":"info","message":"GET /api/posts","service":"warp-app","timestamp":"2025-09-18 18:46:49","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"Retrieved 2 posts","service":"warp-app","timestamp":"2025-09-18 18:46:49"}
+{"level":"info","message":"Received SIGINT, closing database connection...","service":"warp-app","timestamp":"2025-09-18 18:47:38"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"currentTime":"2025-09-18T23:00:02.497Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 23:00:01"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:00:03"}
+{"currentTime":"2025-09-18T23:00:04.088Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:00:03"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:00:33"}
+{"currentTime":"2025-09-18T23:00:34.519Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:00:33"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:01:04"}
+{"currentTime":"2025-09-18T23:01:04.952Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:01:04"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:01:34"}
+{"currentTime":"2025-09-18T23:01:35.520Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:01:34"}
+{"level":"info","message":"Received SIGTERM, closing database connection...","service":"warp-app","timestamp":"2025-09-18 23:02:01"}
+{"level":"info","message":"Initializing application...","service":"warp-app","timestamp":"2025-09-18 23:05:22"}
+{"currentTime":"2025-09-18T23:05:23.758Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"level":"info","message":"Successfully connected to Neon PostgreSQL database","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"level":"info","message":"Server running on port 3000","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"level":"info","message":"Health check: http://localhost:3000/health","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"level":"info","message":"API docs: http://localhost:3000/","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"level":"info","message":"Application initialized successfully","service":"warp-app","timestamp":"2025-09-18 23:05:23"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:05:24"}
+{"currentTime":"2025-09-18T23:05:25.289Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:05:24"}
+{"ip":"::1","level":"info","message":"GET /health","service":"warp-app","timestamp":"2025-09-18 23:05:54"}
+{"currentTime":"2025-09-18T23:05:55.671Z","level":"info","message":"Database connection test successful:","service":"warp-app","timestamp":"2025-09-18 23:05:55"}
+{"level":"info","message":"Received SIGTERM, closing database connection...","service":"warp-app","timestamp":"2025-09-18 23:06:18"}
